@@ -16,7 +16,7 @@ Department of Computer Science and Engineering
 ---
 
 > **Quick links for students**  
-> Class schedule · Syllabus overview · Study materials · NPTEL & videos · Assessment
+> Class schedule · Syllabus overview · Study materials · Content Beyond Syllabus · Assessment
 
 ---
 
@@ -53,14 +53,36 @@ Slides, notes, assignments and sample codes will be uploaded here.
 
 ---
 
-## Useful Resources
+## Content Beyond Syllabus
 
-**NPTEL (Official)**  
-[Compiler Design – Prof. Santanu Chattopadhyay](https://nptel.ac.in/courses/106105190)
+Optional resources for students who want to explore further.
 
-**YouTube Playlists**  
-[Gate Smashers – Complete Course](https://www.youtube.com/playlist?list=PLxCzCOWd7aiEKtKSIHYusizkESC42diyc)  
-[Education 4u – Bhanu Priya](https://www.youtube.com/playlist?list=PLrjkTql3jnm-wW5XdvumCa1u9LjczipjA)
+**Modern Compiler Frameworks**
+- [LLVM Official Documentation](https://llvm.org/docs/) — start with the Getting Started and tutorial sections
+- [Writing a simple compiler with LLVM](https://llvm.org/docs/tutorial/) (Kaleidoscope tutorial)
+
+**Alternative Tools**
+- [ANTLR](https://www.antlr.org/) — powerful parser generator (alternative to Lex/YACC)
+- Flex & Bison advanced examples (search GitHub for mini-compiler projects)
+
+**Video Lectures & Playlists**
+- [NPTEL Compiler Design – Prof. Santanu Chattopadhyay](https://nptel.ac.in/courses/106105190)
+- [Gate Smashers Complete Playlist](https://www.youtube.com/playlist?list=PLxCzCOWd7aiEKtKSIHYusizkESC42diyc)
+- [Education 4u – Bhanu Priya](https://www.youtube.com/playlist?list=PLrjkTql3jnm-wW5XdvumCa1u9LjczipjA)
+
+**Notes & Papers**
+- [NPTEL Notes & Assignments Repository](https://github.com/Shivammittal13ai/Compiler-Design_NPTEL-2025)
+- Survey papers on compiler optimizations (search IEEE Xplore / ACM Digital Library: "compiler optimization survey")
+- Dragon Book (*Compilers: Principles, Techniques, and Tools* — Aho et al.) for deeper reference
+
+**Hands-on Ideas**
+- Build a mini-compiler for a small language using Flex + Bison
+- Explore how GCC or Clang implements specific optimizations
+- Study Just-In-Time (JIT) compilation basics
+
+---
+
+## Useful Resources (Core)
 
 **Books**  
 - *Engineering a Compiler* — Cooper & Torczon  
