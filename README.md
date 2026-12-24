@@ -1,86 +1,105 @@
-# Compiler Design (PCCST601)
+<div align="center">
 
-**Govt. Engineering College Wayanad**  
-Department of Computer Science and Engineering  
-**B.Tech – Sixth Semester**  
+# Compiler Design
+### PCCST601 · B.Tech Computer Science & Engineering
+
+![Semester](https://img.shields.io/badge/Semester-S6-blue?style=flat-square)
+![Credits](https://img.shields.io/badge/Credits-4-green?style=flat-square)
+![Type](https://img.shields.io/badge/Type-Theory-orange?style=flat-square)
+![Marks](https://img.shields.io/badge/CIE%20%2B%20ESE-40%20%2B%2060-purple?style=flat-square)
+
+**Government Engineering College Wayanad**  
+Department of Computer Science and Engineering
+
 **Faculty:** Prof. Rajeev K K  
-**Room:** B104  
-**W.E.F.:** 14 December 2026
+**Classroom:** B104  
+**Effective from:** 14 December 2026
+
+</div>
 
 ---
 
-## Timetable (Compiler Design only)
+## About the Course
 
-| Day       | Time            | Type     |
-|-----------|-----------------|----------|
-| Tuesday   | 10:30 – 11:30   | Theory   |
-| Wednesday | 14:30 – 15:30   | Theory   |
-| Thursday  | 09:30 – 10:30   | Theory   |
-| Friday    | 10:20 – 11:10   | Tutorial |
+This is a core theory course for **B.Tech Sixth Semester** students of Computer Science and related programmes (CS/CD/CU/CC/CN/CB). It covers the full compiler construction pipeline — from scanning and parsing to intermediate representations, code generation, and optimization — with hands-on exposure to Lex and YACC.
+
+**Prerequisite:** PCCST302
 
 ---
 
-## Course Snapshot
+## Class Schedule
 
-| Item              | Detail                  |
-|-------------------|-------------------------|
-| Course Code       | PCCST601                |
-| Credits           | 4                       |
-| Teaching Hours    | 3 : 1 : 0 : 0           |
-| CIE Marks         | 40                      |
-| ESE Marks         | 60                      |
-| Exam Duration     | 2 hrs 30 min            |
-| Prerequisite      | PCCST302                |
+| Day | Time | Session |
+|-----|------|---------|
+| **Tuesday** | 10:30 – 11:30 | Theory |
+| **Wednesday** | 14:30 – 15:30 | Theory |
+| **Thursday** | 09:30 – 10:30 | Theory |
+| **Friday** | 10:20 – 11:10 | Tutorial |
 
 ---
 
-## Modules at a Glance
+## Quick Facts
 
-1. **Introduction & Scanners** (6 hrs)  
-   Compiler structure, regular expressions, Lex hands-on.
-
-2. **Top-Down Parsing** (10 hrs)  
-   Left recursion, left factoring, recursive descent, LL(1).
-
-3. **Bottom-Up Parsing & Intermediate Representations** (16 hrs)  
-   Shift-reduce, LR(1), YACC calculator, three-address code, syntax-directed translation.
-
-4. **Code Generation & Optimization** (14 hrs)  
-   Code shape, local/regional/global optimization.
+| | |
+|---|---|
+| **Course Code** | PCCST601 |
+| **Programme** | B.Tech (CSE and allied) |
+| **Semester** | Sixth (S6) |
+| **Teaching Scheme** | 3 Lecture + 1 Tutorial |
+| **Credits** | 4 |
+| **CIE / ESE** | 40 / 60 |
+| **Exam Duration** | 2 hours 30 minutes |
 
 ---
 
-## Course Outcomes
+## Syllabus Overview
 
-Students will be able to:
-- Build a scanner for a given language specification.
-- Construct parse trees and detect syntactic errors.
-- Apply semantic analysis techniques.
-- Generate intermediate code representations.
-- Apply optimization strategies.
+| Module | Topic | Hours |
+|--------|-------|-------|
+| **1** | Introduction, Compiler Structure, Scanners & Lex | 6 |
+| **2** | Top-Down Parsing (Recursive Descent, LL(1)) | 10 |
+| **3** | Bottom-Up Parsing (LR(1)), Intermediate Representations, Syntax-Directed Translation | 16 |
+| **4** | Code Generation & Optimization | 14 |
 
 ---
 
-## Recommended Resources
+## Learning Outcomes
+
+By the end of the course you should be able to:
+
+- Build a scanner from a language specification
+- Construct parse trees and detect syntax errors
+- Apply semantic analysis techniques
+- Generate intermediate code
+- Apply local, regional and global optimization strategies
+
+---
+
+## Resources
 
 **Text Books**
-- *Engineering a Compiler* – Keith D. Cooper & Linda Torczon (Elsevier, 3/e, 2023)
-- *Lex & Yacc* – John R. Levine et al. (O’Reilly, 2/e)
+- *Engineering a Compiler* — Keith D. Cooper & Linda Torczon (Elsevier, 3rd ed., 2023)
+- *Lex & Yacc* — John R. Levine, Tony Mason & Doug Brown (O’Reilly, 2nd ed.)
 
-**NPTEL**  
-https://archive.nptel.ac.in/courses/106/105/106105190/
+**Video Lectures**  
+[NPTEL – Compiler Design](https://archive.nptel.ac.in/courses/106/105/106105190/)
 
 ---
 
 ## Assessment
 
-**CIE (40)**  
-Attendance 5 + Assignment/Microproject 15 + Internal Exam 1 (10) + Internal Exam 2 (10)
+**Continuous Internal Evaluation (40 marks)**  
+Attendance (5) + Assignment / Micro-project (15) + Internal Exam 1 (10) + Internal Exam 2 (10)
 
-**ESE (60)**  
-Part A: 8 short questions × 3 marks = 24  
-Part B: 4 questions × 9 marks = 36 (choice of 1 out of 2 per module)
+**End Semester Examination (60 marks)**  
+- Part A: 8 short questions × 3 marks = 24  
+- Part B: 4 questions × 9 marks = 36 (answer one out of two from each module)
 
 ---
 
-*This repository is maintained for students of the course. Check regularly for announcements, notes, and lab links.*
+<div align="center">
+
+*Notes, announcements and additional materials will be posted here.*  
+*Check back regularly.*
+
+</div>
