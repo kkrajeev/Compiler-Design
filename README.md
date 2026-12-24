@@ -1,147 +1,119 @@
 <div align="center">
 
-# Compiler Design
-### PCCST601 · B.Tech Computer Science & Engineering
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4A90D9,100:2C5AA0&height=180&section=header&text=Compiler%20Design&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=PCCST601%20%C2%B7%20B.Tech%20CSE%20%C2%B7%20Semester%206&descAlignY=55&descSize=18"/>
 
-![Semester](https://img.shields.io/badge/Semester-S6-blue?style=flat-square)
-![Credits](https://img.shields.io/badge/Credits-4-green?style=flat-square)
-![Type](https://img.shields.io/badge/Type-Theory-orange?style=flat-square)
-![Marks](https://img.shields.io/badge/CIE%20%2B%20ESE-40%20%2B%2060-purple?style=flat-square)
+![Semester](https://img.shields.io/badge/Semester-S6-1E90FF?style=for-the-badge)
+![Credits](https://img.shields.io/badge/Credits-4-28A745?style=for-the-badge)
+![Theory](https://img.shields.io/badge/Type-Theory-FF8C00?style=for-the-badge)
+![Marks](https://img.shields.io/badge/CIE%2BESE-40%2B60-6F42C1?style=for-the-badge)
 
 **Government Engineering College Wayanad**  
 Department of Computer Science and Engineering
 
-**Faculty:** Prof. Rajeev K K  
-**Classroom:** B104  
-**Effective from:** 14 December 2026
+**Faculty:** Prof. Rajeev K K &nbsp;|&nbsp; **Classroom:** B104 &nbsp;|&nbsp; **W.E.F.:** 14 Dec 2026
 
 </div>
 
 ---
 
-## About the Course
-
-This is a core theory course for **B.Tech Sixth Semester** students of Computer Science and related programmes (CS/CD/CU/CC/CN/CB). It covers the full compiler construction pipeline — from scanning and parsing to intermediate representations, code generation, and optimization — with hands-on exposure to Lex and YACC.
+### About the Course
+Core theory course for **B.Tech Sixth Semester** (CSE and allied programmes). Covers the complete compiler pipeline from scanning and parsing to intermediate code, optimization and code generation, with practical exposure to **Lex** and **YACC**.
 
 **Prerequisite:** PCCST302
 
 ---
 
-## Class Schedule
+### Class Schedule
 
-| Day | Time | Session |
-|-----|------|---------|
-| **Tuesday** | 10:30 – 11:30 | Theory |
-| **Wednesday** | 14:30 – 15:30 | Theory |
-| **Thursday** | 09:30 – 10:30 | Theory |
-| **Friday** | 10:20 – 11:10 | Tutorial |
-
----
-
-## Quick Facts
-
-| | |
-|---|---|
-| **Course Code** | PCCST601 |
-| **Programme** | B.Tech (CSE and allied) |
-| **Semester** | Sixth (S6) |
-| **Teaching Scheme** | 3 Lecture + 1 Tutorial |
-| **Credits** | 4 |
-| **CIE / ESE** | 40 / 60 |
-| **Exam Duration** | 2 hours 30 minutes |
+| Day | Time | Type |
+|-----|------|------|
+| Tuesday | 10:30 – 11:30 | Theory |
+| Wednesday | 14:30 – 15:30 | Theory |
+| Thursday | 09:30 – 10:30 | Theory |
+| Friday | 10:20 – 11:10 | Tutorial |
 
 ---
 
-## Syllabus Overview
+### Course Snapshot
+
+| Item | Detail |
+|------|--------|
+| Course Code | PCCST601 |
+| Programme | B.Tech CSE & allied |
+| Teaching Scheme | 3L + 1T |
+| Credits | 4 |
+| CIE / ESE | 40 / 60 |
+| Exam Duration | 2 hr 30 min |
+
+---
+
+### Syllabus at a Glance
 
 | Module | Topic | Hours |
-|--------|-------|-------|
-| **1** | Introduction, Compiler Structure, Scanners & Lex | 6 |
-| **2** | Top-Down Parsing (Recursive Descent, LL(1)) | 10 |
-| **3** | Bottom-Up Parsing (LR(1)), Intermediate Representations, Syntax-Directed Translation | 16 |
-| **4** | Code Generation & Optimization | 14 |
+|--------|-------|:-----:|
+| 1 | Introduction, Compiler Structure, Scanners & Lex | 6 |
+| 2 | Top-Down Parsing (Recursive Descent, LL(1)) | 10 |
+| 3 | Bottom-Up Parsing (LR), Intermediate Representations & SDT | 16 |
+| 4 | Code Generation & Optimization | 14 |
 
 ---
 
-## Learning Outcomes
-
-By the end of the course you should be able to:
-
+### Learning Outcomes
 - Build a scanner from a language specification
 - Construct parse trees and detect syntax errors
 - Apply semantic analysis techniques
 - Generate intermediate code
-- Apply local, regional and global optimization strategies
+- Apply optimization strategies
 
 ---
 
-## Study Materials
+### Study Materials
+Slides, notes, assignments and sample codes will be uploaded here.
 
-Slides, lecture notes, assignments and announcements will be uploaded in this repository.
-
-**Folder structure (coming soon):**
-- `/slides` — Lecture slides (module-wise)
-- `/notes` — Handwritten / typed notes
-- `/assignments` — Assignments & micro-projects
-- `/sample-codes` — Lex / YACC examples
-
-Check this section regularly for new uploads.
+| Folder | Content |
+|--------|---------|
+| `/slides` | Lecture slides (module-wise) |
+| `/notes` | Notes & summaries |
+| `/assignments` | Assignments & micro-projects |
+| `/sample-codes` | Lex & YACC examples |
 
 ---
 
-## Recommended Resources
+### Recommended Resources
 
-### Official NPTEL Course (Working Links)
-- **NPTEL Official Page:** [https://nptel.ac.in/courses/106105190](https://nptel.ac.in/courses/106105190)  
-  (Compiler Design by Prof. Santanu Chattopadhyay, IIT Kharagpur)
-- **SWAYAM / Online Course:** [https://onlinecourses.nptel.ac.in/noc25_cs13/preview](https://onlinecourses.nptel.ac.in/noc25_cs13/preview)
-- **YouTube Playlist (IIT Kharagpur):** [NPTEL Compiler Design](https://www.youtube.com/playlist?list=PLbRMhDVUMngcseCW7wXDvtTDemCuH80fP)
+**Official NPTEL**  
+[NPTEL Compiler Design – Prof. Santanu Chattopadhyay](https://nptel.ac.in/courses/106105190)  
+[SWAYAM Preview](https://onlinecourses.nptel.ac.in/noc25_cs13/preview)  
+[YouTube Playlist](https://www.youtube.com/playlist?list=PLbRMhDVUMngcseCW7wXDvtTDemCuH80fP)
 
-### Popular YouTube Playlists (Easy Explanations)
-- [Compiler Design Complete Playlist – Gate Smashers](https://www.youtube.com/playlist?list=PLxCzCOWd7aiEKtKSIHYusizkESC42diyc) (very popular, exam-oriented)
-- [Compiler Design – Education 4u (Bhanu Priya)](https://www.youtube.com/playlist?list=PLrjkTql3jnm-wW5XdvumCa1u9LjczipjA)
-- [Compiler Design – Neso Academy / similar structured series](https://www.youtube.com/playlist?list=PL6aFkLM6Wp-rYWlSJGmOtex694M3UvG4F)
+**Popular Playlists**  
+[Gate Smashers – Complete Playlist](https://www.youtube.com/playlist?list=PLxCzCOWd7aiEKtKSIHYusizkESC42diyc)  
+[Education 4u – Bhanu Priya](https://www.youtube.com/playlist?list=PLrjkTql3jnm-wW5XdvumCa1u9LjczipjA)
 
-### Text Books
-- *Engineering a Compiler* — Keith D. Cooper & Linda Torczon (Elsevier, 3rd ed., 2023)
-- *Lex & Yacc* — John R. Levine, Tony Mason & Doug Brown (O’Reilly, 2nd ed.)
-- *Compilers: Principles, Techniques, and Tools* (Dragon Book) — Aho, Lam, Sethi, Ullman (reference)
+**Text Books**  
+- *Engineering a Compiler* — Cooper & Torczon (Elsevier, 3/e)  
+- *Lex & Yacc* — Levine, Mason & Brown (O’Reilly)  
+- Dragon Book — Aho et al. (reference)
 
 ---
 
-## Beyond the Syllabus (Advanced / Extra Reading)
-
-These are optional resources for students who want to go deeper:
-
-- **LLVM / Modern Compiler Frameworks**  
-  [LLVM Official Documentation](https://llvm.org/docs/) and beginner tutorials on building a simple compiler with LLVM.
-- **Survey / Tutorial Papers**  
-  - "A Survey of Compiler Optimizations" (various review papers available on IEEE Xplore / ACM)
-  - Papers on Just-In-Time (JIT) compilation and modern optimizers.
-- **Hands-on Projects**  
-  - Build a mini-compiler for a small language using Flex + Bison.  
-  - Explore ANTLR as an alternative to Lex/YACC.  
-  - Study how GCC or Clang implements specific optimizations.
-- **GitHub Repositories with Notes**  
-  - [NPTEL Compiler Design Notes & Assignments](https://github.com/Shivammittal13ai/Compiler-Design_NPTEL-2025)
-  - Various student notes repos (search "Compiler Design notes" on GitHub)
+### Beyond the Syllabus
+Optional for interested students:
+- [LLVM Documentation](https://llvm.org/docs/) & beginner compiler tutorials
+- Mini-compiler projects with Flex + Bison or ANTLR
+- [NPTEL Notes & Assignments Repo](https://github.com/Shivammittal13ai/Compiler-Design_NPTEL-2025)
+- Survey papers on compiler optimizations (IEEE/ACM)
 
 ---
 
-## Assessment
-
-**Continuous Internal Evaluation (40 marks)**  
-Attendance (5) + Assignment / Micro-project (15) + Internal Exam 1 (10) + Internal Exam 2 (10)
-
-**End Semester Examination (60 marks)**  
-- Part A: 8 short questions × 3 marks = 24  
-- Part B: 4 questions × 9 marks = 36 (answer one out of two from each module)
+### Assessment
+**CIE (40):** Attendance 5 + Assignment/Micro-project 15 + Internal Exams 20  
+**ESE (60):** Part A (24 marks) + Part B (36 marks with module-wise choice)
 
 ---
 
 <div align="center">
 
-*Slides, notes and announcements will be posted in this repository.*  
-*Bookmark this page and check regularly.*
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5AA0,100:4A90D9&height=100&section=footer&text=Bookmark%20this%20page%20%26%20check%20regularly&fontSize=16&fontColor=ffffff"/>
 
 </div>
