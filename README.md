@@ -16,7 +16,30 @@ Department of Computer Science and Engineering
 ---
 
 > **Quick links for students**  
-> Class schedule · Syllabus overview · Study materials · Content Beyond Syllabus · Assessment
+> Class schedule · **Syllabus** · Study materials · Content Beyond Syllabus · Assessment
+
+---
+
+## Syllabus
+
+**Download official syllabus:** [Compiler-Design-Syllabus.pdf](syllabus/Compiler-Design-Syllabus.pdf)  
+*(Upload the PDF to the `syllabus/` folder if it is not yet available.)*
+
+### Module-wise Summary
+
+| Module | Topic | Hours |
+|--------|-------|:-----:|
+| **1** | Introduction, Compiler Structure, Scanners & Lex | 6 |
+| **2** | Top-Down Parsing (Recursive Descent, LL(1)) | 10 |
+| **3** | Bottom-Up Parsing (LR), Intermediate Representations & Syntax-Directed Translation | 16 |
+| **4** | Code Generation & Optimization | 14 |
+
+**Course Outcomes**  
+Students will be able to build a scanner, construct parse trees, apply semantic analysis, generate intermediate code, and apply optimization strategies.
+
+**Text Books**  
+- *Engineering a Compiler* — Cooper & Torczon  
+- *Lex & Yacc* — Levine et al.
 
 ---
 
@@ -31,17 +54,6 @@ Department of Computer Science and Engineering
 
 ---
 
-## Syllabus Overview
-
-| Module | Topic | Hours |
-|--------|-------|:-----:|
-| 1 | Introduction, Scanners & Lex | 6 |
-| 2 | Top-Down Parsing (LL(1), Recursive Descent) | 10 |
-| 3 | Bottom-Up Parsing, Intermediate Code & SDT | 16 |
-| 4 | Code Generation & Optimization | 14 |
-
----
-
 ## Study Materials
 
 Slides, notes, assignments and sample codes will be uploaded here.
@@ -50,6 +62,7 @@ Slides, notes, assignments and sample codes will be uploaded here.
 - `/notes` — Notes and summaries
 - `/assignments` — Assignments & micro-projects
 - `/sample-codes` — Lex & YACC examples
+- `/syllabus` — Official syllabus PDF
 
 ---
 
@@ -63,7 +76,6 @@ Optional resources for students who want to explore further.
 
 **Alternative Tools**
 - [ANTLR](https://www.antlr.org/) — powerful parser generator (alternative to Lex/YACC)
-- Flex & Bison advanced examples (search GitHub for mini-compiler projects)
 
 **Video Lectures & Playlists**
 - [NPTEL Compiler Design – Prof. Santanu Chattopadhyay](https://nptel.ac.in/courses/106105190)
@@ -72,21 +84,7 @@ Optional resources for students who want to explore further.
 
 **Notes & Papers**
 - [NPTEL Notes & Assignments Repository](https://github.com/Shivammittal13ai/Compiler-Design_NPTEL-2025)
-- Survey papers on compiler optimizations (search IEEE Xplore / ACM Digital Library: "compiler optimization survey")
-- Dragon Book (*Compilers: Principles, Techniques, and Tools* — Aho et al.) for deeper reference
-
-**Hands-on Ideas**
-- Build a mini-compiler for a small language using Flex + Bison
-- Explore how GCC or Clang implements specific optimizations
-- Study Just-In-Time (JIT) compilation basics
-
----
-
-## Useful Resources (Core)
-
-**Books**  
-- *Engineering a Compiler* — Cooper & Torczon  
-- *Lex & Yacc* — Levine et al.
+- Dragon Book for deeper reference
 
 ---
 
