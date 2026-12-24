@@ -75,14 +75,56 @@ By the end of the course you should be able to:
 
 ---
 
-## Resources
+## Study Materials
 
-**Text Books**
+Slides, lecture notes, assignments and announcements will be uploaded in this repository.
+
+**Folder structure (coming soon):**
+- `/slides` — Lecture slides (module-wise)
+- `/notes` — Handwritten / typed notes
+- `/assignments` — Assignments & micro-projects
+- `/sample-codes` — Lex / YACC examples
+
+Check this section regularly for new uploads.
+
+---
+
+## Recommended Resources
+
+### Official NPTEL Course (Working Links)
+- **NPTEL Official Page:** [https://nptel.ac.in/courses/106105190](https://nptel.ac.in/courses/106105190)  
+  (Compiler Design by Prof. Santanu Chattopadhyay, IIT Kharagpur)
+- **SWAYAM / Online Course:** [https://onlinecourses.nptel.ac.in/noc25_cs13/preview](https://onlinecourses.nptel.ac.in/noc25_cs13/preview)
+- **YouTube Playlist (IIT Kharagpur):** [NPTEL Compiler Design](https://www.youtube.com/playlist?list=PLbRMhDVUMngcseCW7wXDvtTDemCuH80fP)
+
+### Popular YouTube Playlists (Easy Explanations)
+- [Compiler Design Complete Playlist – Gate Smashers](https://www.youtube.com/playlist?list=PLxCzCOWd7aiEKtKSIHYusizkESC42diyc) (very popular, exam-oriented)
+- [Compiler Design – Education 4u (Bhanu Priya)](https://www.youtube.com/playlist?list=PLrjkTql3jnm-wW5XdvumCa1u9LjczipjA)
+- [Compiler Design – Neso Academy / similar structured series](https://www.youtube.com/playlist?list=PL6aFkLM6Wp-rYWlSJGmOtex694M3UvG4F)
+
+### Text Books
 - *Engineering a Compiler* — Keith D. Cooper & Linda Torczon (Elsevier, 3rd ed., 2023)
 - *Lex & Yacc* — John R. Levine, Tony Mason & Doug Brown (O’Reilly, 2nd ed.)
+- *Compilers: Principles, Techniques, and Tools* (Dragon Book) — Aho, Lam, Sethi, Ullman (reference)
 
-**Video Lectures**  
-[NPTEL – Compiler Design](https://archive.nptel.ac.in/courses/106/105/106105190/)
+---
+
+## Beyond the Syllabus (Advanced / Extra Reading)
+
+These are optional resources for students who want to go deeper:
+
+- **LLVM / Modern Compiler Frameworks**  
+  [LLVM Official Documentation](https://llvm.org/docs/) and beginner tutorials on building a simple compiler with LLVM.
+- **Survey / Tutorial Papers**  
+  - "A Survey of Compiler Optimizations" (various review papers available on IEEE Xplore / ACM)
+  - Papers on Just-In-Time (JIT) compilation and modern optimizers.
+- **Hands-on Projects**  
+  - Build a mini-compiler for a small language using Flex + Bison.  
+  - Explore ANTLR as an alternative to Lex/YACC.  
+  - Study how GCC or Clang implements specific optimizations.
+- **GitHub Repositories with Notes**  
+  - [NPTEL Compiler Design Notes & Assignments](https://github.com/Shivammittal13ai/Compiler-Design_NPTEL-2025)
+  - Various student notes repos (search "Compiler Design notes" on GitHub)
 
 ---
 
@@ -99,7 +141,7 @@ Attendance (5) + Assignment / Micro-project (15) + Internal Exam 1 (10) + Intern
 
 <div align="center">
 
-*Notes, announcements and additional materials will be posted here.*  
-*Check back regularly.*
+*Slides, notes and announcements will be posted in this repository.*  
+*Bookmark this page and check regularly.*
 
 </div>
